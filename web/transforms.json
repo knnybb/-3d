@@ -1,0 +1,399 @@
+{
+  "IMG01_corridor": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/IMG01_corridor_world.ply",
+    "num_gaussians": 396610,
+    "scale": 1.0,
+    "yaw_rect_deg": -28.0,
+    "world_rot_deg": 180.0,
+    "cam_pos_world": [
+      1.45,
+      14.05,
+      1.456
+    ],
+    "cam_fwd_world": [
+      -0.4694,
+      -0.8828,
+      -0.0158
+    ],
+    "cam_up_world": [
+      -0.004,
+      -0.0158,
+      0.9999
+    ],
+    "clip_world": [
+      -0.25,
+      2.55,
+      8.3,
+      11.95,
+      -0.08,
+      3.65
+    ]
+  },
+  "IMG02_meeting": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/IMG02_meeting_world.ply",
+    "num_gaussians": 1061144,
+    "scale": 1.08,
+    "yaw_rect_deg": -5.5,
+    "world_rot_deg": -90.0,
+    "cam_pos_world": [
+      2.394,
+      10.154,
+      1.172
+    ],
+    "cam_fwd_world": [
+      0.9904,
+      -0.0928,
+      -0.1022
+    ],
+    "cam_up_world": [
+      0.097,
+      -0.0592,
+      0.9935
+    ],
+    "clip_world": [
+      2.42,
+      7.45,
+      8.42,
+      11.92,
+      -0.08,
+      3.7
+    ]
+  },
+  "IMG03_roomA_S": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/IMG03_roomA_S_world.ply",
+    "num_gaussians": 1007665,
+    "scale": 0.96,
+    "yaw_rect_deg": 40.0,
+    "world_rot_deg": 180.0,
+    "cam_pos_world": [
+      0.557,
+      8.198,
+      1.518
+    ],
+    "cam_fwd_world": [
+      0.6427,
+      -0.766,
+      -0.013
+    ],
+    "cam_up_world": [
+      0.0139,
+      -0.0052,
+      0.9999
+    ],
+    "clip_world": [
+      -0.25,
+      7.55,
+      -0.25,
+      8.15,
+      -0.08,
+      3.8
+    ]
+  },
+  "IMG08_roomA_N": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/IMG08_roomA_N_world.ply",
+    "num_gaussians": 123477,
+    "scale": 0.98,
+    "yaw_rect_deg": 41.5,
+    "world_rot_deg": 0.0,
+    "cam_pos_world": [
+      3.283,
+      0.364,
+      1.643
+    ],
+    "cam_fwd_world": [
+      -0.6626,
+      0.749,
+      0.0065
+    ],
+    "cam_up_world": [
+      0.0104,
+      0.0006,
+      0.9999
+    ],
+    "clip_world": [
+      -0.25,
+      7.45,
+      7.15,
+      8.65,
+      -0.08,
+      3.8
+    ]
+  },
+  "IMG11_roomB_E": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/IMG11_roomB_E_world.ply",
+    "num_gaussians": 496870,
+    "scale": 0.9,
+    "yaw_rect_deg": -38.5,
+    "world_rot_deg": -90.0,
+    "cam_pos_world": [
+      0.135,
+      16.545,
+      1.538
+    ],
+    "cam_fwd_world": [
+      0.7801,
+      -0.6206,
+      -0.08
+    ],
+    "cam_up_world": [
+      0.0635,
+      -0.0487,
+      0.9968
+    ],
+    "clip_world": [
+      2.05,
+      7.55,
+      11.88,
+      17.95,
+      -0.08,
+      3.8
+    ]
+  },
+  "IMG14_roomB_W": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/IMG14_roomB_W_world.ply",
+    "num_gaussians": 170481,
+    "scale": 0.87,
+    "yaw_rect_deg": 43.0,
+    "world_rot_deg": 90.0,
+    "cam_pos_world": [
+      6.96,
+      16.133,
+      1.539
+    ],
+    "cam_fwd_world": [
+      -0.731,
+      -0.6813,
+      -0.0384
+    ],
+    "cam_up_world": [
+      -0.0194,
+      -0.0355,
+      0.9992
+    ],
+    "clip_world": [
+      -0.25,
+      2.15,
+      11.88,
+      17.95,
+      -0.08,
+      3.8
+    ]
+  },
+  "PHO_8006_roomB_N": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/PHO_8006_roomB_N_world.ply",
+    "num_gaussians": 1077395,
+    "scale": 0.96,
+    "yaw_rect_deg": 0.0,
+    "world_rot_deg": -1.0,
+    "cam_pos_world": [
+      1.243,
+      13.76,
+      1.365
+    ],
+    "cam_fwd_world": [
+      0.0163,
+      0.9746,
+      -0.2233
+    ],
+    "cam_up_world": [
+      0.01,
+      0.2231,
+      0.9747
+    ],
+    "clip_world": [
+      -0.2,
+      7.45,
+      11.9,
+      17.95,
+      -0.08,
+      3.75
+    ],
+    "corr_score": 1.7304
+  },
+  "PHO_8008_corridor": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/PHO_8008_corridor_world.ply",
+    "num_gaussians": 863461,
+    "scale": 1.04,
+    "yaw_rect_deg": -2.5,
+    "world_rot_deg": 182.0,
+    "cam_pos_world": [
+      1.38,
+      9.84,
+      1.24
+    ],
+    "cam_fwd_world": [
+      -0.0054,
+      -0.9885,
+      -0.1508
+    ],
+    "cam_up_world": [
+      -0.0437,
+      -0.1505,
+      0.9877
+    ],
+    "clip_world": [
+      -0.2,
+      2.55,
+      7.5,
+      12.15,
+      -0.08,
+      3.65
+    ],
+    "corr_score": 1.1002
+  },
+  "PHO_8010_meet_SW": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/PHO_8010_meet_SW_world.ply",
+    "num_gaussians": 787223,
+    "scale": 0.86,
+    "yaw_rect_deg": -44.5,
+    "world_rot_deg": 88.0,
+    "cam_pos_world": [
+      4.88,
+      9.76,
+      1.291
+    ],
+    "cam_fwd_world": [
+      -0.6577,
+      0.6878,
+      -0.3072
+    ],
+    "cam_up_world": [
+      -0.195,
+      0.2385,
+      0.9514
+    ],
+    "clip_world": [
+      2.35,
+      7.35,
+      8.38,
+      11.95,
+      -0.08,
+      3.65
+    ],
+    "corr_score": 0.9574
+  },
+  "PHO_8011_meet_NW": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/PHO_8011_meet_NW_world.ply",
+    "num_gaussians": 961412,
+    "scale": 0.86,
+    "yaw_rect_deg": -35.5,
+    "world_rot_deg": 91.0,
+    "cam_pos_world": [
+      5.76,
+      8.66,
+      1.297
+    ],
+    "cam_fwd_world": [
+      -0.7942,
+      0.5447,
+      -0.2694
+    ],
+    "cam_up_world": [
+      -0.2183,
+      0.158,
+      0.963
+    ],
+    "clip_world": [
+      2.35,
+      7.35,
+      8.38,
+      11.95,
+      -0.08,
+      3.65
+    ],
+    "corr_score": 1.4033
+  },
+  "PHO_8013_meet_S": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/PHO_8013_meet_S_world.ply",
+    "num_gaussians": 492085,
+    "scale": 0.9,
+    "yaw_rect_deg": -1.0,
+    "world_rot_deg": 180.0,
+    "cam_pos_world": [
+      4.68,
+      10.73,
+      0.741
+    ],
+    "cam_fwd_world": [
+      -0.0174,
+      -0.9985,
+      0.0516
+    ],
+    "cam_up_world": [
+      0.0011,
+      0.0516,
+      0.9987
+    ],
+    "clip_world": [
+      2.4,
+      7.3,
+      8.38,
+      11.85,
+      -0.08,
+      3.65
+    ],
+    "corr_score": 2.2523
+  },
+  "PHO_8018_roomA_NE": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/PHO_8018_roomA_NE_world.ply",
+    "num_gaussians": 989250,
+    "scale": 1.1,
+    "yaw_rect_deg": 3.5,
+    "world_rot_deg": 0.0,
+    "cam_pos_world": [
+      3.54,
+      0.493,
+      1.586
+    ],
+    "cam_fwd_world": [
+      -0.0616,
+      0.974,
+      -0.2182
+    ],
+    "cam_up_world": [
+      0.0046,
+      0.2189,
+      0.9757
+    ],
+    "clip_world": [
+      -0.2,
+      7.45,
+      -0.2,
+      8.55,
+      -0.08,
+      3.75
+    ],
+    "corr_score": 0.8953
+  },
+  "PHO_8021_roomA_NW": {
+    "ply_world": "/Users/Admin1/Desktop/sharp-3dgs/unified_office_3d/ply_aligned/PHO_8021_roomA_NW_world.ply",
+    "num_gaussians": 1110513,
+    "scale": 0.92,
+    "yaw_rect_deg": 35.5,
+    "world_rot_deg": 2.0,
+    "cam_pos_world": [
+      6.24,
+      1.684,
+      1.571
+    ],
+    "cam_fwd_world": [
+      -0.6067,
+      0.7913,
+      -0.0762
+    ],
+    "cam_up_world": [
+      -0.0538,
+      0.0547,
+      0.9971
+    ],
+    "clip_world": [
+      -0.2,
+      7.45,
+      -0.2,
+      8.55,
+      -0.08,
+      3.75
+    ],
+    "corr_score": 0.8816
+  }
+}

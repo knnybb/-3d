@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+*.egg-info/
+
+# Large 3D / Media Source Binaries (>100MB or raw personal captures)
+*.blend
+*.blend1
+*.ply
+*.splat
+*.mp4
+*.mov
+pho*/
+ply_*/
+renders/video_frames_raw/
+renders/video_frames_hd/
+textures_hd/lightmaps/*.exr
